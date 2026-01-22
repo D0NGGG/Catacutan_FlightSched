@@ -1,0 +1,100 @@
+:root {
+	--sf-red: #cc0000;
+	--sf-dark: #8b0000;
+	--white: #ffffff;
+	--bg: #f8f9fa;
+}
+
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: var(--bg);
+	margin: 0;
+}
+
+header {
+	background: var(--sf-red);
+	color: white;
+	padding: 30px;
+	text-align: center;
+	border-bottom: 5px solid var(--sf-dark);
+}
+
+.container {
+	width: 90%;
+	max-width: 1200px;
+	margin: 20px auto;
+}
+
+.section-title {
+	border-left: 5px solid var(--sf-red);
+	padding-left: 15px;
+	margin: 40px 0 20px;
+	color: #333;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 20px;
+}
+
+.card {
+	background: white;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	border: 1px solid #ddd;
+}
+
+.card-img {
+	height: 120px;
+	background-size: cover;
+	background-position: center;
+}
+
+.card-body {
+	padding: 15px;
+	position: relative;
+}
+
+.status-badge {
+	background: #28a745;
+	color: white;
+	font-size: 10px;
+	padding: 2px 6px;
+	border-radius: 4px;
+	position: absolute;
+	right: 15px;
+	top: 15px;
+}
+
+.route {
+	font-size: 1.2em;
+	color: var(--sf-red);
+	margin: 10px 0;
+}
+
+.details p {
+	margin: 5px 0;
+	font-size: 0.85em;
+	color: #555;
+}
+
+.tz-label {
+	color: var(--sf-red);
+	font-weight: bold;
+	font-style: italic;
+}
+
+footer {
+	background: #222;
+	color: #bbb;
+	padding: 40px 20px;
+	margin-top: 50px;
+	text-align: center;
+}
+
+.timezone-mini span {
+	margin: 0 10px;
+	font-size: 0.9em;
+}
